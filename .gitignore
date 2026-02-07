@@ -1,0 +1,30 @@
+# .gitignore
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+backend/.env
+ai-agent/.env
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Secrets
+*.env.*
+!.env.example
+
+# Other common ignores
+node_modules/
+dist/
+build/
+.next/
